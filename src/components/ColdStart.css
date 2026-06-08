@@ -1,0 +1,73 @@
+.cs-scrim {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 60;
+}
+.cs {
+  width: 100%;
+  max-width: 560px;
+  padding: 30px 30px 26px;
+  outline: none;
+}
+.cs-title {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.cs-helper {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.cs-privacy {
+  margin-top: 18px;
+}
+.cs-privacy-icon {
+  flex: none;
+  color: var(--green);
+}
+.cs-privacy-text {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #6ee7a8;
+}
+
+.cs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 22px;
+}
+.cs-chip {
+  padding: 8px 14px;
+  font-size: 12.5px;
+}
+
+.cs-actions {
+  margin-top: 26px;
+  align-items: center;
+}
+.cs-build {
+  padding-left: 18px;
+  padding-right: 18px;
+}
+.cs-build:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  filter: none;
+}
+.cs-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.22);
+}

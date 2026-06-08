@@ -1,0 +1,64 @@
+/* FeedSense — Dark Intelligence design tokens (PRD §3.2 / §3.3) */
+:root {
+  /* Canvas */
+  --canvas-0: #050811;
+  --canvas-1: #070b16;
+  --canvas-grad: radial-gradient(1200px 800px at 18% -8%, #0c1430 0%, transparent 55%),
+    radial-gradient(1000px 700px at 100% 0%, #0a1126 0%, transparent 50%),
+    linear-gradient(180deg, #050811 0%, #070b16 100%);
+
+  /* Panels */
+  --panel: rgba(13, 20, 36, 0.82);
+  --panel-solid: #0d1424;
+  --panel-soft: rgba(13, 20, 36, 0.55);
+  --panel-border: #1f2a44;
+  --panel-border-soft: rgba(31, 42, 68, 0.6);
+
+  /* Text */
+  --text-1: #f8fafc;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
+
+  /* Accents */
+  --purple: #8b5cf6;
+  --purple-dim: rgba(139, 92, 246, 0.16);
+  --cyan: #38bdf8;
+  --cyan-dim: rgba(56, 189, 248, 0.16);
+  --green: #22c55e;
+  --green-dim: rgba(34, 197, 94, 0.14);
+  --yellow: #facc15;
+  --yellow-dim: rgba(250, 204, 21, 0.14);
+  --red: #fb7185;
+  --red-dim: rgba(251, 113, 133, 0.14);
+
+  /* Gradients */
+  --grad-explore: linear-gradient(90deg, #8b5cf6 0%, #38bdf8 100%);
+  --grad-purple-cyan: linear-gradient(120deg, #8b5cf6, #38bdf8);
+
+  /* Typography */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  --fs-title: 20px;
+  --fs-title-mobile: 18px;
+  --fs-meta: 12.5px;
+  --fs-body: 14px;
+
+  /* Geometry */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --shadow-panel: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 18px 50px -28px rgba(0, 0, 0, 0.8);
+  --shadow-glow-purple: 0 0 0 1px rgba(139, 92, 246, 0.35), 0 8px 40px -12px rgba(139, 92, 246, 0.45);
+
+  /* Layout */
+  --rail-w: 308px;
+  --drawer-w: 396px;
+  --nav-h: 60px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Match-score thresholds (PRD 5.2) */
+:root {
+  --match-high: var(--green);
+  --match-mid: var(--yellow);
+  --match-low: var(--text-3);
+}

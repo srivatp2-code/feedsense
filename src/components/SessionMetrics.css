@@ -1,0 +1,84 @@
+.sm {
+  padding: 16px;
+}
+.sm-head {
+  align-items: center;
+  margin-bottom: 14px;
+}
+.sm-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.sm-live {
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6ee7a8;
+}
+
+.sm-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sm-row {
+  display: grid;
+  grid-template-columns: 1fr 72px auto;
+  align-items: center;
+  gap: 12px;
+}
+.sm-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.sm-row-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sm-row-value {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-1);
+}
+.sm-spark {
+  display: block;
+}
+.sm-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 11.5px;
+  font-weight: 700;
+  justify-self: end;
+}
+.sm-trend-up {
+  color: var(--green);
+}
+.sm-trend-down {
+  color: var(--red);
+}
+.sm-arrow {
+  font-size: 8px;
+}
+
+.sm-foot {
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--panel-border-soft);
+}
+.sm-foot-icon {
+  flex: none;
+  color: var(--green);
+}
+.sm-foot .meta {
+  color: var(--text-3);
+  font-size: 11.5px;
+  line-height: 1.4;
+}

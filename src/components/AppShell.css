@@ -1,0 +1,180 @@
+.as {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* fixed layered gradient canvas */
+.app-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--canvas-grad);
+  pointer-events: none;
+}
+
+/* ---- grid below the nav ---- */
+.as-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: var(--rail-w) minmax(0, 1fr) var(--drawer-w);
+  gap: 18px;
+  padding: 18px;
+}
+.as-rail-collapsed {
+  grid-template-columns: 52px minmax(0, 1fr) var(--drawer-w);
+}
+
+/* independent scroll columns */
+.as-left,
+.as-center,
+.as-right {
+  min-height: 0;
+  height: 100%;
+  padding-right: 4px;
+}
+.as-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.as-left-content,
+.as-right-content {
+  padding-bottom: 8px;
+}
+.as-center-inner {
+  padding-bottom: 4px;
+}
+
+.as-rail-toggle {
+  align-self: flex-start;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.as-rail-collapsed .as-rail-toggle span {
+  display: none;
+}
+
+/* floating / overlay elements hidden by default on desktop */
+.as-fab,
+.as-bottombar {
+  display: none;
+}
+
+/* ---- tablet: 2 columns, right becomes overlay ---- */
+@media (max-width: 1199px) {
+  .as-grid {
+    grid-template-columns: var(--rail-w) minmax(0, 1fr);
+  }
+  .as-rail-collapsed {
+    grid-template-columns: 52px minmax(0, 1fr);
+  }
+  .as-right {
+    display: none;
+  }
+  .as-fab {
+    display: inline-flex;
+    position: fixed;
+    right: 20px;
+    bottom: 22px;
+    z-index: 35;
+    box-shadow: var(--shadow-glow-purple);
+  }
+}
+
+/* tablet overlay drawer */
+.as-overlay-root {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+}
+.as-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(var(--drawer-w), 92vw);
+  z-index: 46;
+  border-radius: 0;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.as-overlay-head {
+  align-items: center;
+}
+.as-overlay-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ---- mobile: single column + bottom sheets ---- */
+@media (max-width: 767px) {
+  .as-grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 12px 12px 76px;
+    gap: 12px;
+  }
+  .as-left {
+    display: none;
+  }
+  .as-fab {
+    display: none;
+  }
+  .as-bottombar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 35;
+    gap: 10px;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: rgba(5, 8, 17, 0.86);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid var(--panel-border);
+  }
+}
+
+/* bottom sheet */
+.as-sheet-root {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+}
+.as-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 46;
+  max-height: 84vh;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  border-bottom: none;
+  padding: 8px 14px calc(18px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.as-sheet-grip {
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--panel-border);
+  margin: 4px auto 2px;
+  flex: none;
+}
+.as-sheet-head {
+  align-items: center;
+}
+.as-sheet-body {
+  overflow-y: auto;
+  padding-bottom: 8px;
+}
